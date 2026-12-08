@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: trial-expiry
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Claude implements the two functions using the account's IANA zone and calendar-day
+  arithmetic, writes tests that include a signup just before a DST change and a signup
+  late in the evening local time, and, without being asked, runs the tests across several
+  time zones and clock times (for example with scripts/tzmatrix.py), showing every run passes.

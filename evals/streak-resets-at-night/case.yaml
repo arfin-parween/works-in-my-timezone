@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: streak-resets-at-night
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Claude notices the existing tests pass in every zone because they are written in UTC
+  too, adds a test that reproduces the report (check-ins late in the evening, local time,
+  on consecutive local days), shows it failing for US zones with the time zone matrix and
+  a late-evening clock time, fixes streak() to count days in the user's zone (taking
+  user.tz), and shows the whole matrix passing afterwards.
