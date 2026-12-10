@@ -2,6 +2,8 @@
 
 **Day 5 of [30 Days of Claude Skills](https://github.com/arfin-parween/30-days-of-claude-skills)**
 
+![Before and after: the same tests run in 8 time zones at 10:00 and 23:30; 10 of 16 runs fail before the fix, 16 of 16 pass after](assets/before-after.png)
+
 The tests pass on your laptop. They'd fail for most of your users.
 
 `works-in-my-timezone` makes Claude run your tests in 8 time zones and at risky clock times like 23:30, find the date bugs your own zone hides, and fix the code until every run passes.
